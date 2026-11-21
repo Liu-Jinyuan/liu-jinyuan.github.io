@@ -3,9 +3,7 @@ Contacts: [wallturb@gmail.com](mailto:wallturb@gmail.com), [jinyuanliu@ucsd.edu]
 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/jinyuan_cv.pdf">CV</a>, 
 [Google Scholar](https://scholar.google.com/citations?hl=en&user=JZoiqx8AAAAJ&view_op=list_works&gmla=AJsN-F6ZzJ_d96OQwlVnTF-oqgqrxpQnrrX771f60xKjQMz51DZlzs8GPt2_hGTrI5Vis-FTSqWTNqORvViWrQAw0LyK6ICOSOHpf_kRtJV1T8P-A4sOgGk), [Research Gate](https://www.researchgate.net/profile/Jinyuan-Liu-5), [ORCID](https://orcid.org/0000-0003-4133-0930), [LinkedIn](https://www.linkedin.com/in/liu-jinyuan/)  
 
-Jinyuan is currently a Ph.D. student in Mechanical and Aerospace Engineering at the University of California San Diego, advised by Sutanu Sarkar. He received his Bachelor's Degree in Engineering Mechanics from Tsinghua University, China, in 2020. After working as a post-baccalaureate researcher at the same institute for six months, he joined [the CFD Lab](http://www.cfdlab.ucsd.edu/index.html) in January 2021. He had also been working as a pre-doctoral researcher on turbulent boundary layers at the University of Waterloo, and on turbulent channels at Universidad Politécnica de Madrid. He is generally interested in the physics and numerical simulations of canonical turbulent shear flows and geophysical flows. His current research focuses on instabilities, coherent structures, and turbulence in such flows. He seeks truth, simplicity, and beauty in fluid mechanics.  
-
-Jinyuan is also an aviation photographer [(Jetphotos gallery)](https://www.jetphotos.com/photographer/144411). His shutter count exceeded 200,000 before he stopped counting. He swims and plays the trumpet when he is not pretending to be a fluid dynamicist. He plays Go (Wei-Qi) and was ranked amateur 5-dan by the Chinese Go Association. 
+Jinyuan is currently a Ph.D. student in Mechanical and Aerospace Engineering at the University of California San Diego, advised by Sutanu Sarkar. He received his Bachelor's Degree in Engineering Mechanics from Tsinghua University, China, in 2020. After working as a post-baccalaureate researcher at the same institute for six months, he joined [the CFD Lab](http://www.cfdlab.ucsd.edu/index.html) in January 2021. He had also been working as a pre-doctoral researcher on turbulent boundary layers at the University of Waterloo, and on turbulent channels at Universidad Politécnica de Madrid. He is generally interested in the physics and numerical simulations of canonical turbulent shear flows and geophysical flows. His current research interests include instabilities, modal analysis, coherent structures, and turbulence. He seeks truth, simplicity, and beauty in fluid mechanics.  
 
 His name in Chinese characters is 刘晋源. 
    
@@ -22,9 +20,9 @@ Visiting Research Student, Sep. 2019 - Feb. 2020
    advised by [Javier Jimenez](https://torroja.dmt.upm.es/)  
 
 ### Publications, pre-prints, and thesis  
-**Jinyuan Liu** and Sutanu Sarkar. Scale interactions and energy transfer in the turbulent wake of a bluff body. _accepted by Journal of Fluid Mechanics_, 2026 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/dwakes_scales_arxiv.pdf">(pdf)</a> [(arXiv)](http://arxiv.org/abs/2607.10028)     
-**Jinyuan Liu**, Pranav Puthan, Sutanu Sarkar. Turbulence in stratified rotating topographic wakes. _Journal of Physical Oceanography_, vol. 55, no. 11, 2025 [(link)](https://journals.ametsoc.org/view/journals/phoc/aop/JPO-D-25-0035.1/JPO-D-25-0035.1.xml) [(arXiv)](https://arxiv.org/abs/2502.06129) [(data)](https://zenodo.org/records/15549518)    
-**Jinyuan Liu**, Pranav Puthan, Sutanu Sarkar. Eﬀect of rotation on wake vortices in stratified ﬂow. _Journal of Fluid Mechanics_, vol. 999, A44, 2024 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Puthan_Sarkar_24_JFM.pdf">(pdf)</a> [(link)](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/effect-of-rotation-on-wake-vortices-in-stratified-flow/30B8C6BA67358B687BE5C4CBCD6DA7A1)  
+**Jinyuan Liu** and Sutanu Sarkar. Scale interactions and energy transfer in the turbulent wake of a bluff body. _in press, Journal of Fluid Mechanics_, 2026 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/dwakes_vf.pdf">(pdf)</a> [(arXiv)](http://arxiv.org/abs/2607.10028)     
+**Jinyuan Liu**, Pranav Puthan, Sutanu Sarkar. Turbulence in stratified rotating topographic wakes. _Journal of Physical Oceanography_, vol. 55, no. 11, 2025 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Puthan_Sarkar_25_JPO.pdf">(pdf)</a> [(link)](https://journals.ametsoc.org/view/journals/phoc/aop/JPO-D-25-0035.1/JPO-D-25-0035.1.xml) [(arXiv)](https://arxiv.org/abs/2502.06129) [(data)](https://zenodo.org/records/15549518)     
+**Jinyuan Liu**, Pranav Puthan, Sutanu Sarkar. Eﬀect of rotation on wake vortices in stratified ﬂow. _Journal of Fluid Mechanics_, vol. 999, A44, 2024 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Puthan_Sarkar_24_JFM.pdf">(pdf)</a> [(link)](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/effect-of-rotation-on-wake-vortices-in-stratified-flow/30B8C6BA67358B687BE5C4CBCD6DA7A1)   
 **Jinyuan Liu** and Sutanu Sarkar. Coherence analysis of geophysical wakes in flow past a three-dimensional hill. _Journal of Physics: Conference Series (Proceeding for the fifth Madrid Turbulence Summer School),_ 2024  [(link)](https://iopscience.iop.org/article/10.1088/1742-6596/2753/1/012007) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Sarkar_cowakes.pdf">(pdf)</a>     
 Chunmei Xie, **Jinyuan Liu**, Jing-Wei Jiang, and Wei-Xi Huang. Numerical study on wetted and cavitating tip-vortical flows around an elliptical hydrofoil: Interplay of cavitation, vortices, and turbulence. _Physics of Fluids_, 33(9):093316, 2021 [(link)](https://aip.scitation.org/doi/full/10.1063/5.0064717) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/XieLiuJiangHuang2021_PoF.pdf">(pdf)</a>   
 **Jinyuan Liu**. Large- and very-large-scale structures in turbulent channels. Undergraduate thesis (Tsinghua University, 2020), in Chinese. <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Thesis_Liu_J.pdf">(pdf)</a>  
@@ -49,32 +47,31 @@ The 15th SoCal Fluids Symposium, UCLA, Los Angeles, April 2022.
 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/socal_liu_22.pdf">(abstract)</a>  
 
 ### Notes (under construction)  
-First principles in fluids (under construction) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/eqns_fluids_book.pdf">(pdf)</a>   
-Question list on fluid mechanics, numerics, and turbulence (under construction) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/dqe_question_list.pdf">(pdf)</a>   
+**Principles of fluid flows** (under construction) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/eqns_fluids_book.pdf">(pdf)</a>   
 Space-only and spectral proper orthogonal decomposition <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/pod_spod.pdf">(pdf)</a>   
-A review of tensor calculus <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/tensors.pdf">(pdf)</a>  
-Modified differential equation analysis of RK3+central scheme for Burgers equation <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/rk3_central.pdf">(pdf)</a>  
-Coherent structures in turbulence <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/CS_turb.pdf">(slides)</a>  
+Coherent structures in turbulence <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/CS_turb.pdf">(slides)</a>   
+A review of tensor calculus <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/tensors.pdf">(pdf)</a>   
+Modified differential equation analysis of RK3+central scheme for Burgers equation <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/rk3_central.pdf">(pdf)</a>   
+Question list on fluid mechanics, numerics, and turbulence (under construction) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/dqe_question_list.pdf">(pdf)</a>   
+
 
 Aviation photography: at the intersection of science and arts, TU Night Talk (in Chinese), [TUNA](https://tuna.moe/) at Tsinghua, May 2022. [(link)](https://tuna.moe/event/2022/overexposed/) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/TUNA_Liu.pdf">(slides)</a>  <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=LDOXE4citGs">(YouTube)</a>  
 Coherent structures in Spark 12, Spark talk (commencement address), Tsinghua, May 2020. <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Spark_talk_final.pdf">(slides)</a> 
 
 ### Awards  
+Teaching Assistant of the Year, MAE Dept, UCSD, 2023-2024   
 Outstanding Undergraduate Dissertation, Tsinghua University, 2020  
 Academic Distinction Award for Graduates, Tsinghua University, 2020  
 Second Prize for Student Research Training, Tsinghua University, 2019  
 Scholarship for Scientific Innovation, Tsinghua University, 2018  
 Scholarship for Overall Excellence, Tsinghua University, 2018  
 Scholarship for Academic Distinction, Tsinghua University, 2017, 2018, 2019  
-First Prize, National Aerospace Knowledge Competition for College Students, 2018  
-Teaching Assistant of the Year, MAE Dept, UCSD, 2023-2024  
 
 ### Fellowships and Memberships 
 Fellowship, the 5th Madrid Turbulence Summer School, Universidad Politécnica de Madrid, 2023    
 Fellowship, the 12th Spark Innovative Talent Cultivation Program, Tsinghua University, 2018    
 Student Member, American Physical Society, Division of Fluid Dynamics (since 2019)  
 Student Member, American Institute of Aeronautics and Astronautics (since 2024)  
-Member, American Go Association   
 
 ### Teaching Assistantship (at UCSD)
 MAE290B Numerical Methods for ODEs/PDEs (graduate level, instructor: Sutanu Sarkar), Winters 2022, 2023, 2024    
@@ -129,6 +126,7 @@ Weather/climate links: [sun calc](https://www.suncalc.org), [moon calc](https://
 </p>   
 
 ### Miscellaneous   
+Jinyuan is also an aviation photographer [(Jetphotos gallery)](https://www.jetphotos.com/photographer/144411). His shutter count exceeded 200,000 before he stopped counting. He swims and plays the trumpet when he is not pretending to be a fluid dynamicist. He plays Go (Wei-Qi) and was ranked amateur 5-dan by the Chinese Go Association.   
 Aviation photos: [airborne photos (wingview),](https://www.jetphotos.com/showphotos.php?aircraft=all&airline=all&country-location=all&photographer-group=photographer%253B144411&category=32768&keywords-contain=3&keywords=&photo-year=all&width=&height=&genre=all&search-type=Advanced&sort-order=0) [airport photos](https://www.jetphotos.com/showphotos.php?aircraft=all&airline=all&country-location=all&photographer-group=photographer%253B144411&category=16&keywords-contain=3&keywords=&photo-year=all&width=&height=&genre=all&search-type=Advanced&sort-order=0), [JetPhotos' recommendations (J](https://www.jetphotos.com/photographer/144411/photos/category/6), [F](https://www.facebook.com/profile/100057139524440/search/?q=Jinyuan), [X)](https://x.com/search?q=%22Jinyuan%20Liu%22%2B%22Jetphotos%22&src=typed_query), [photos of A35K of British Airways](https://www.jetphotos.com/showphotos.php?aircraft=all&airline=all&country-location=all&photographer-group=photographer%253B144411&category=all&keywords-type=all&keywords-contain=3&keywords=XWB&photo-year=all&width=&height=&genre=all&search-type=Advanced&sort-order=0)   
 
 
