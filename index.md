@@ -19,17 +19,21 @@ Visiting Research Student, Sep. 2019 - Feb. 2020
    School of Aeronautics, Universidad Politécnica de Madrid,  
    advised by [Javier Jimenez](https://torroja.dmt.upm.es/)  
 
-### Publications, pre-prints, and thesis  
+### Publications, preprints, and thesis  
+**Refereed journal publications or submitted manuscripts**   
 **Jinyuan Liu** and Sutanu Sarkar. Scale interactions and energy transfer in the turbulent wake of a bluff body. _in press, Journal of Fluid Mechanics_, 2026 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/dwakes_vf.pdf">(pdf)</a> [(arXiv)](http://arxiv.org/abs/2607.10028)     
 **Jinyuan Liu**, Pranav Puthan, Sutanu Sarkar. Turbulence in stratified rotating topographic wakes. _Journal of Physical Oceanography_, vol. 55, no. 11, 2025 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Puthan_Sarkar_25_JPO.pdf">(pdf)</a> [(link)](https://journals.ametsoc.org/view/journals/phoc/aop/JPO-D-25-0035.1/JPO-D-25-0035.1.xml) [(arXiv)](https://arxiv.org/abs/2502.06129) [(data)](https://zenodo.org/records/15549518)     
 **Jinyuan Liu**, Pranav Puthan, Sutanu Sarkar. Eﬀect of rotation on wake vortices in stratified ﬂow. _Journal of Fluid Mechanics_, vol. 999, A44, 2024 <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Puthan_Sarkar_24_JFM.pdf">(pdf)</a> [(link)](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/effect-of-rotation-on-wake-vortices-in-stratified-flow/30B8C6BA67358B687BE5C4CBCD6DA7A1)   
-**Jinyuan Liu** and Sutanu Sarkar. Coherence analysis of geophysical wakes in flow past a three-dimensional hill. _Journal of Physics: Conference Series (Proceeding for the fifth Madrid Turbulence Summer School),_ 2024  [(link)](https://iopscience.iop.org/article/10.1088/1742-6596/2753/1/012007) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Sarkar_cowakes.pdf">(pdf)</a>     
 Chunmei Xie, **Jinyuan Liu**, Jing-Wei Jiang, and Wei-Xi Huang. Numerical study on wetted and cavitating tip-vortical flows around an elliptical hydrofoil: Interplay of cavitation, vortices, and turbulence. _Physics of Fluids_, 33(9):093316, 2021 [(link)](https://aip.scitation.org/doi/full/10.1063/5.0064717) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/XieLiuJiangHuang2021_PoF.pdf">(pdf)</a>   
+**Conference Proceedings**   
+**Jinyuan Liu** and Sutanu Sarkar. Coherent structures and turbulence in bluff-body wakes. _AIAA SciTech Forum,_ 2027 (pdf) (link)    
+**Jinyuan Liu** and Sutanu Sarkar. Coherence analysis of geophysical wakes in flow past a three-dimensional hill. _Journal of Physics: Conference Series (Proceeding for the fifth Madrid Turbulence Summer School),_ 2024  [(link)](https://iopscience.iop.org/article/10.1088/1742-6596/2753/1/012007) <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Liu_Sarkar_cowakes.pdf">(pdf)</a>     
+**Thesis**   
 **Jinyuan Liu**. Large- and very-large-scale structures in turbulent channels. Undergraduate thesis (Tsinghua University, 2020), in Chinese. <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/Thesis_Liu_J.pdf">(pdf)</a>  
 
 ### Talks and conference presentations  
-AIAA Scitech Forum 2027, Orlando, January 2027. (abstract)  
-The 79th Annual Meeting of APS DFD, Orlando, November 2026. (abstract)        
+AIAA Scitech Forum 2027, Orlando, January 2027. (abstract) (paper)    
+The 79th Annual Meeting of APS DFD, Orlando, November 2026. [(abstract)](https://dfd-meeting.aps.org/dfd/2026/events/L49/3)          
 The 19th SoCal Fluids Symposium, UC Riverside, April 2026. <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/socal_26_liu.pdf">(abstract)</a>   
 JSOE Research Expo 2026, UCSD, La Jolla, April 2026.  <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/jsoe_2026.pdf">(poster)</a>    
 The 78th Annual Meeting of APS DFD, Houston, November 2025. <a target="_blank" rel="noopener noreferrer" href="https://raw.githubusercontent.com/Liu-Jinyuan/liu-jinyuan.github.io/main/docs/aps_25_liu.pdf">(abstract)</a>   
