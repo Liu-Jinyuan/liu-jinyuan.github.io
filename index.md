@@ -86,7 +86,7 @@ MAE214A Intro to Turbulence and Mixing (graduate level, instructor: Sutanu Sarka
 MAE101A Introductory Fluid Mechanics (upper division, instructor: Sutanu Sarkar), Fall 2026  
 MAE101B 'Advanced' Fluid Mechanics (upper division, instructor: Hieu Pham), Winter 2025  
 MAE8 MATLAB Programming for Engineering Sciences (upper division, instructor: Hieu Pham), Fall 2025  
-MAE108 Probabilistic and Statistical Tools in Engineering (upper division, instructor: Hieu Pham), Winter 2027  
+
 
 ### Services 
 Referee for: Journal of Fluid Mechanics, Physics of Fluids, Acta Mechanica Sinica  
